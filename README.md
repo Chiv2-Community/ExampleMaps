@@ -6,9 +6,15 @@ after a repository is created from this template. Links using them only work in 
 
 # ExampleMaps
 
-Example Chivalry 2 Maps for the ArgonSDK project
+Example Chivalry 2 Maps for the ArgonSDK project. Contains examples for FFA, TDM and LTS gamemodes.
 
-Documentation site: [https://Chiv2-Community.github.io/ExampleMaps/](https://Chiv2-Community.github.io/ExampleMaps/)
+These maps only use assets available in the base game (extracted and imported into the SDK).
+Base meshes and atmospherics are implemented as sublevels (`Maps/Sublevels`). Actual example maps contain only gameplay-relevant actors.
+
+<img width="2746" height="1534" alt="HighresScreenshot00000" src="https://github.com/user-attachments/assets/b8bb292b-de4b-443c-b1f4-6ed889fd0d59" />
+
+
+<!-- Documentation site: [https://Chiv2-Community.github.io/ExampleMaps/](https://Chiv2-Community.github.io/ExampleMaps/) -->
 
 ---
 
