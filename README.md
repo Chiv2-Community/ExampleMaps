@@ -11,6 +11,13 @@ Example Chivalry 2 Maps for the ArgonSDK project. Contains examples for FFA, TDM
 These maps only use assets available in the base game (extracted and imported into the SDK).
 Base meshes and atmospherics are implemented as sublevels (`Maps/Sublevels`). Actual example maps contain only gameplay-relevant actors.
 
+Features:
+- RunInSpawners, GroupSpawners
+- SpawnSequences
+- CombatZones
+- Destination Generators
+- Warmup Camera
+
 <img width="2746" height="1534" alt="HighresScreenshot00000" src="https://github.com/user-attachments/assets/b8bb292b-de4b-443c-b1f4-6ed889fd0d59" />
 
 
